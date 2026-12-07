@@ -144,3 +144,7 @@ build/
 
 # oh-my-claudecode local state
 .omc/
+.claude/HANDOFF.md
+.claude/tasks/
+CLAUDE.local.md
+.claude/settings.local.json

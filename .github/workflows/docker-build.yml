@@ -177,7 +177,7 @@ jobs:
       # for keyless signing, and we do not want to sign unmerged code anyway.
       - name: Install cosign
         if: github.event_name != 'pull_request'
-        uses: sigstore/cosign-installer@398d4b0eeef1380460a10c8013a76f728fb906ac # v3.9.1
+        uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
 
       # ---------------------------------------------------------------
       # Registry logins are conditional on non-PR events because:
